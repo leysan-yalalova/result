@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Roboto-Bold";
+  src: url("../fonts/Roboto-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Roboto-Italic";
+  src: url("../fonts/Roboto-Italic.ttf") format("truetype");
+  font-weight: italic;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Roboto-Regular";
+  src: url("../fonts/Roboto-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+.articl {
+  font-family: "Roboto-Bold", Arial, sans-serif;
+  width: 440px;
+  height: 508px;
+  box-sizing: border-box;
+  border: 1px solid rgb(0, 0, 0);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  background: rgb(196, 196, 196);
+}
+.articl .articl-ul {
+  font-family: "Roboto-Bold", Arial, sans-serif;
+  margin-top: 0;
+  margin-left: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+.articl .articl-ul-li {
+  font-family: "Roboto-Bold", Arial, sans-serif;
+  width: 333px;
+  height: 29px;
+  box-sizing: border-box;
+  border: 2px solid rgb(0, 0, 0);
+  background: rgb(227, 227, 227);
+}
+
+.container-input {
+  width: 333px;
+  height: 40px;
+  background: rgb(255, 255, 255);
+}
+
+.articl-outputRepos-p {
+  display: flex;
+  justify-content: space-between;
+  width: 335px;
+  height: 67px;
+  box-sizing: border-box;
+  border: 1px solid rgb(0, 0, 0);
+  background: rgb(226, 123, 235);
+}
+
+.dog-nail {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/*# sourceMappingURL=styles.css.map */

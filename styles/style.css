@@ -1,0 +1,95 @@
+@font-face {
+  font-family: "Roboto-Bold";
+  src: url("../fonts/Roboto-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Roboto-Italic";
+  src: url("../fonts/Roboto-Italic.ttf") format("truetype");
+  font-weight: italic;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Roboto-Regular";
+  src: url("../fonts/Roboto-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  display: flex;
+}
+
+.articl {
+  margin: auto;
+  width: 440px;
+  height: 508px;
+  box-sizing: border-box;
+  border: 1px solid rgb(0, 0, 0);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  background: rgb(196, 196, 196);
+}
+.articl .articl-ul {
+  font-family: "Roboto-Regular", Arial, sans-serif;
+  margin-top: 0;
+  margin-left: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+.articl .articl-ul-li {
+  width: 333px;
+  height: 29px;
+  box-sizing: border-box;
+  border: 2px solid rgb(0, 0, 0);
+  background: rgb(227, 227, 227);
+}
+.articl .articl-ul-li:hover {
+  background-color: aqua;
+}
+
+.container-input {
+  font-family: "Roboto-Bold", Arial, sans-serif;
+  font-size: 30px;
+  width: 325px;
+  height: 40px;
+  background: rgb(255, 255, 255);
+}
+
+.articl-outputRepos-p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 333px;
+  height: 67px;
+  box-sizing: border-box;
+  border: 1px solid rgb(0, 0, 0);
+  background: rgb(226, 123, 235);
+  justify-items: center;
+}
+.articl-outputRepos-p .articl-outputRepos-p-pre {
+  transform: translate(1px, 9px);
+  margin: 0;
+  font-family: "Roboto-Regular", Arial, sans-serif;
+}
+.articl-outputRepos-p .closeButton {
+  margin: 0;
+  padding: 0;
+  height: 42px;
+  width: 38px;
+}
+.articl-outputRepos-p .closeButton img {
+  width: 30px;
+  height: 30px;
+  transform: translate(0, 5px);
+}
+.articl-outputRepos-p .closeButton .img2 {
+  transform: translate(0, -30px);
+}
+
+.dog-nail {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/*# sourceMappingURL=style.css.map */
